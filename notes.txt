@@ -1,0 +1,12 @@
+"Cybersecurity of COSPAS-SARSAT and EPIRB: threat and attacker models, exploits, future research" — Costin, Khandker, Turtiainen, Hämäläinen (arXiv, 2023).
+
+https://arxiv.org/pdf/2302.08361
+
+What this POC does: demonstrates the logical vulnerability the paper describes — COSPAS-SARSAT beacon messages have no 
+cryptographic authentication or freshness check, so a captured message can be replayed or a new one spoofed — and 
+then shows a hardened design (HMAC + nonce/timestamp) that closes the gap. Everything runs on synthetic in-memory bits.
+
+What it deliberately does not do: produce a bit-exact encoder of the real C/S T.001 spec or anything that touches RF/SDR 
+hardware. I've used a simplified, clearly-labeled illustrative frame format and parity code instead of the 
+real BCH generator polynomials/bit layout, so the artifact is a teaching/demo tool rather than something that 
+could be repurposed to construct a real spoofed distress signal.

@@ -1,0 +1,7 @@
+# Local cache folders
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local configuration files containing hidden api secrets
+.venv
