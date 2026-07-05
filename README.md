@@ -56,7 +56,7 @@ streamlit run app.py
 
 Then open the local URL Streamlit prints (usually http://localhost:8501).
 
-## Suggested walkthrough for an interview
+## Walkthrough
 
 1. Start on **Normal operation**, legacy mode — show a clean accept.
 2. Switch to **Replay attack**, legacy mode — point out the receiver
@@ -73,7 +73,7 @@ Then open the local URL Streamlit prints (usually http://localhost:8501).
    responsible disclosure/POC-building for safety-critical systems, which
    is itself a relevant signal for a security role.
 
-## Extending it further (talking points, not required for the demo)
+## Extending it further
 
 - Swap the toy parity code for a proper Reed-Solomon/BCH library to show
   error-correction understanding without touching the real spec.
