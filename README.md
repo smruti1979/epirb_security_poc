@@ -24,7 +24,7 @@ without any risk of interacting with real search-and-rescue systems:
 - **Purpose:** to make the *security reasoning* from the paper concrete
   and demoable — "no authentication → replay/spoofing possible" and
   "add authentication + freshness → both attacks blocked" — for a
-  portfolio/interview walkthrough, not to build an operational tool.
+  proof of concept only.
 
 ## What it demonstrates
 
@@ -70,8 +70,7 @@ Then open the local URL Streamlit prints (usually http://localhost:8501).
 5. Use the "run all three side by side" panel at the bottom to give a
    one-glance summary.
 6. Talk through the safety design choices above — shows judgment about
-   responsible disclosure/POC-building for safety-critical systems, which
-   is itself a relevant signal for a security role.
+   responsible disclosure/POC-building for safety-critical systems.
 
 ## Extending it further
 
